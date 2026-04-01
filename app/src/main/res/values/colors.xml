@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy defaults -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Brand Palette -->
+    <color name="bg_dark_navy">#0D1B2A</color>
+    <color name="bg_dark_teal">#1B3A4B</color>
+    <color name="brand_emerald">#004D40</color>
+    <color name="brand_teal">#00796B</color>
+
+    <!-- Accent / CTA -->
+    <color name="accent_green">#00E676</color>
+    <color name="accent_green_dark">#00C853</color>
+    <color name="accent_green_surface">#1A00E676</color>
+
+    <!-- Danger / Warning -->
+    <color name="danger_red">#FF5252</color>
+    <color name="danger_red_dark">#D32F2F</color>
+    <color name="warning_amber">#FFD740</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_muted">#607D8B</color>
+
+    <!-- Surface / Glass -->
+    <color name="glass_surface">#22FFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_surface_light">#12FFFFFF</color>
+
+    <!-- Status bar -->
+    <color name="status_bar">#0D1B2A</color>
+</resources>

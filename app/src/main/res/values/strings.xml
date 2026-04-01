@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shield Scam Detector</string>
+
+    <!-- Main Screen -->
+    <string name="app_title">SHIELD</string>
+    <string name="app_tagline">AI-Powered Scam Defense</string>
+    <string name="activate_shield">ACTIVATE SHIELD</string>
+    <string name="deactivate_shield">DEACTIVATE SHIELD</string>
+    <string name="shield_active">Shield Active</string>
+    <string name="shield_inactive">Shield Inactive</string>
+    <string name="status_monitoring">Monitoring live audio for threats…</string>
+    <string name="status_ready">Your AI defense is ready. Activate to begin real-time scam detection.</string>
+
+    <!-- Stats -->
+    <string name="stat_scans">Scans</string>
+    <string name="stat_threats">Threats</string>
+    <string name="stat_uptime">Uptime</string>
+
+    <!-- History -->
+    <string name="recent_activity">Recent Activity</string>
+    <string name="no_activity_yet">No scans yet. Activate the shield to begin.</string>
+    <string name="verdict_safe">Safe</string>
+    <string name="verdict_threat">Threat</string>
+
+    <!-- Overlay -->
+    <string name="scam_detected">⚠ SCAM DETECTED</string>
+    <string name="overlay_dismiss">DISMISS</string>
+    <string name="overlay_confidence">Confidence: %1$d%%</string>
+    <string name="overlay_description">Highly suspicious activity detected. Avoid sharing sensitive data.</string>
+
+    <!-- Service -->
+    <string name="notif_title">Scam Shield Active</string>
+    <string name="notif_text">Monitoring live call for phishing patterns…</string>
+    <string name="toast_activated">Scam Shield Activated!</string>
+    <string name="toast_deactivated">Scam Shield Deactivated</string>
+    <string name="toast_overlay_perm">Please enable Overlay Permission</string>
+</resources>
