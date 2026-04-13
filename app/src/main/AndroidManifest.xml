@@ -8,8 +8,12 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <application
+        android:name=".RtShieldApp"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
@@ -17,7 +21,7 @@
         android:theme="@style/Theme.ScamDetector">
 
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.main.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -26,13 +30,25 @@
         </activity>
 
         <activity
-            android:name=".OverlayActivity"
+            android:name=".ui.overlay.OverlayActivity"
             android:theme="@style/Theme.MaterialComponents.Dialog"
             android:excludeFromRecents="true"
             android:launchMode="singleTop" />
 
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:theme="@style/Theme.ScamDetector" />
+
+        <activity
+            android:name=".ui.debug.DebugDashboardActivity"
+            android:theme="@style/Theme.ScamDetector" />
+
+        <activity
+            android:name=".ui.privacy.PrivacyActivity"
+            android:theme="@style/Theme.ScamDetector" />
+
         <service
-            android:name=".ScamDetectionService"
+            android:name=".service.ScamDetectionService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="microphone" />

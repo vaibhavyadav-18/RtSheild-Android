@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark_navy"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="48dp"
+        android:paddingBottom="32dp">
+
+        <!-- Toolbar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/btnBackDebug"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@android:drawable/ic_menu_revert"
+                app:tint="@color/text_primary" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:text="@string/debug_title"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Service State -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="SERVICE" android:textColor="@color/accent_green"
+            android:textSize="12sp" android:letterSpacing="0.1" android:textStyle="bold" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/stat_card_bg"
+            android:orientation="vertical" android:padding="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="State:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgServiceState" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="STOPPED" android:textColor="@color/text_muted" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Pipeline:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgPipelineStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="IDLE" android:textColor="@color/text_muted" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="STT:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgSttStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="—" android:textColor="@color/text_muted" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Inferences:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgInferenceCount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/text_muted" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Avg Inference:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgAvgInference" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0ms" android:textColor="@color/text_muted" android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Live Text -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="LIVE TEXT" android:textColor="@color/accent_green"
+            android:textSize="12sp" android:letterSpacing="0.1" android:textStyle="bold" />
+        <TextView android:id="@+id/tvDbgCurrentText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/stat_card_bg" android:padding="14dp"
+            android:text="No text" android:textColor="@color/text_secondary" android:textSize="12sp"
+            android:maxLines="5" android:lineSpacingExtra="2dp" />
+
+        <!-- Scores -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="SCORES" android:textColor="@color/accent_green"
+            android:textSize="12sp" android:letterSpacing="0.1" android:textStyle="bold" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/stat_card_bg"
+            android:orientation="vertical" android:padding="14dp">
+
+            <!-- ML Score -->
+            <TextView android:id="@+id/tvDbgMlScore" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ML: 0.0%" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <ProgressBar android:id="@+id/pbMlScore" style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="4dp"
+                android:max="100" android:progress="0" android:progressTint="@color/accent_green"
+                android:progressBackgroundTint="@color/glass_surface" />
+
+            <!-- Keyword Score -->
+            <TextView android:id="@+id/tvDbgKeywordScore" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="Keyword: 0.0%" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <ProgressBar android:id="@+id/pbKeywordScore" style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="4dp"
+                android:max="100" android:progress="0" android:progressTint="@color/warning_amber"
+                android:progressBackgroundTint="@color/glass_surface" />
+
+            <!-- Context Score -->
+            <TextView android:id="@+id/tvDbgContextScore" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="Context: 0.0%" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <ProgressBar android:id="@+id/pbContextScore" style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="4dp"
+                android:max="100" android:progress="0" android:progressTint="@color/brand_teal"
+                android:progressBackgroundTint="@color/glass_surface" />
+
+            <!-- Final Score -->
+            <TextView android:id="@+id/tvDbgFinalScore" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="Final: 0.0%" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+            <ProgressBar android:id="@+id/pbFinalScore" style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="10dp" android:layout_marginTop="4dp"
+                android:max="100" android:progress="0" android:progressTint="@color/danger_red"
+                android:progressBackgroundTint="@color/glass_surface" />
+        </LinearLayout>
+
+        <!-- Detection Info -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="DETECTION" android:textColor="@color/accent_green"
+            android:textSize="12sp" android:letterSpacing="0.1" android:textStyle="bold" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/stat_card_bg"
+            android:orientation="vertical" android:padding="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Threat Level:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgThreatLevel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="NONE" android:textColor="@color/accent_green" android:textSize="13sp" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Scam Type:" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDbgScamType" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="none" android:textColor="@color/text_muted" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/tvDbgKeywords" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="Keywords: none" android:textColor="@color/text_muted" android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

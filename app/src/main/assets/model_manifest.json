@@ -1,0 +1,7 @@
+{
+    "model_name": "tinybert-scam-v2",
+    "version": "2.0.0",
+    "input_length": 64,
+    "created": "2026-04-12",
+    "description": "TinyBERT 4L quantized binary scam classifier with India-specific coverage"
+}

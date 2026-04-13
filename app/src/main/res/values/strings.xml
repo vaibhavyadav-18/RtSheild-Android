@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Shield Scam Detector</string>
+    <string name="app_name">RtShield</string>
 
     <!-- Main Screen -->
-    <string name="app_title">SHIELD</string>
-    <string name="app_tagline">AI-Powered Scam Defense</string>
+    <string name="app_title">RTSHIELD</string>
+    <string name="app_tagline">AI-Powered Scam Defense • Fully Offline</string>
     <string name="activate_shield">ACTIVATE SHIELD</string>
     <string name="deactivate_shield">DEACTIVATE SHIELD</string>
     <string name="shield_active">Shield Active</string>
@@ -30,9 +30,46 @@
     <string name="overlay_description">Highly suspicious activity detected. Avoid sharing sensitive data.</string>
 
     <!-- Service -->
-    <string name="notif_title">Scam Shield Active</string>
+    <string name="notif_title">RtShield Active</string>
     <string name="notif_text">Monitoring live call for phishing patterns…</string>
     <string name="toast_activated">Scam Shield Activated!</string>
     <string name="toast_deactivated">Scam Shield Deactivated</string>
     <string name="toast_overlay_perm">Please enable Overlay Permission</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_detection">Detection</string>
+    <string name="settings_sensitivity">Sensitivity</string>
+    <string name="settings_mode">Detection Mode</string>
+    <string name="settings_call_only">Call Only</string>
+    <string name="settings_always_on">Always On</string>
+    <string name="settings_alerts">Alerts</string>
+    <string name="settings_sound">Sound Alert</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_auto_dismiss">Auto-dismiss</string>
+    <string name="settings_data">Data</string>
+    <string name="settings_clear_history">Clear Scan History</string>
+    <string name="settings_model">Model Information</string>
+    <string name="settings_about">About</string>
+    <string name="settings_privacy">Privacy Policy</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_offline">🔒 All processing happens on your device</string>
+    <string name="privacy_no_record">🎙️ No audio is recorded or stored permanently</string>
+    <string name="privacy_no_transmit">🌐 No data is transmitted to any server</string>
+    <string name="privacy_local_ml">🧠 Machine learning inference runs locally</string>
+    <string name="privacy_clearable">🗑️ Scan history is stored locally and can be cleared at any time</string>
+    <string name="privacy_mic_only">📱 Microphone is used only during active monitoring</string>
+
+    <!-- Debug -->
+    <string name="debug_title">Pipeline Debug</string>
+
+    <!-- Scam Types -->
+    <string name="scam_banking">Banking Scam</string>
+    <string name="scam_upi_kyc">UPI/KYC Scam</string>
+    <string name="scam_tech">Tech Support Scam</string>
+    <string name="scam_lottery">Lottery/Prize Scam</string>
+    <string name="scam_government">Government Scam</string>
+    <string name="scam_gift_card">Gift Card Scam</string>
 </resources>

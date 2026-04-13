@@ -59,24 +59,49 @@
                 app:layout_constraintTop_toTopOf="parent" />
         </androidx.constraintlayout.widget.ConstraintLayout>
 
+        <!-- Scam Type Badge -->
+        <TextView
+            android:id="@+id/tvScamType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/history_item_bg"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
         <!-- Divider -->
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:layout_marginVertical="14dp"
+            android:layout_marginVertical="12dp"
             android:background="#40FFFFFF" />
 
-        <!-- Confidence level -->
+        <!-- Threat Level -->
+        <TextView
+            android:id="@+id/tvThreatLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Threat: HIGH"
+            android:textColor="#FFCDD2"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Confidence -->
         <TextView
             android:id="@+id/tvConfidence"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
             android:text="Confidence: 0%"
             android:textColor="#FFCDD2"
             android:textSize="14sp"
             android:textStyle="bold" />
 
-        <!-- Detected text snippet -->
+        <!-- Detected text -->
         <TextView
             android:id="@+id/tvDetectedText"
             android:layout_width="match_parent"
@@ -87,6 +112,27 @@
             android:text="@string/overlay_description"
             android:textColor="#FFCDD2"
             android:textSize="13sp" />
+
+        <!-- Matched Keywords -->
+        <TextView
+            android:id="@+id/tvKeywords"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="#FFCDD2"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <!-- Auto-dismiss countdown -->
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAlignment="center"
+            android:textColor="#80FFFFFF"
+            android:textSize="11sp"
+            android:visibility="gone" />
 
     </LinearLayout>
 </androidx.cardview.widget.CardView>
